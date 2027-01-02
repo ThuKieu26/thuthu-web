@@ -1,0 +1,1 @@
+var e=`/thuthu-web/assets/vision_wasm_internal-71BQElmk.wasm`;export{e as default};
